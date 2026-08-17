@@ -3,7 +3,16 @@
 一个为 **DeepSeek Harness Web** 输入栏打造的「思考等级」滑动变阻器控件。
 A retro sliding rheostat (sliding potentiometer) control for the **reasoning level** in the DeepSeek Harness web composer input bar.
 
-![style] 复古滑杆 · 3D 立体 · 主题令牌统一 · 合成机械音效
+![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+![platform](https://img.shields.io/badge/platform-DeepSeek%20Harness%20Web-4a9eff)
+
+复古滑杆 · 3D 立体 · 主题令牌统一 · 合成机械音效
+
+## 预览 Preview
+
+浅色 / 深色主题下的外观（当前档位 `high`）：
+
+![dsh-thinking-level-slider](docs/screenshot.png)
 
 ## 功能 Features
 

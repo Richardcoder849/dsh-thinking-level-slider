@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; }
+  .wrap { display: flex; gap: 48px; padding: 48px 64px; align-items: center; }
+  .card { display: flex; flex-direction: column; gap: 14px; padding: 28px 36px; border: 1px solid rgba(120,120,120,0.35); border-radius: 6px; }
+  .light { background: #ffffff; }
+  .dark  { background: #1b1b1f; }
+  .title { font-size: 22px; font-weight: 500; }
+  .light .title { color: #1a1a1e; }
+  .dark .title  { color: #ececef; }
+  .control { display: inline-flex; align-items: center; gap: 8px; }
+  .val { font-size: 14px; font-weight: 500; min-width: 44px; }
+  .light .val { color: #1a1a1e; }
+  .dark .val  { color: #ececef; }
+  .cap { font-size: 13px; font-weight: 400; }
+  .light .cap { color: #6b6b73; }
+  .dark .cap  { color: #9a9aa3; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card light">
+    <div class="title">思考等级</div>
+    <div class="control">
+      <svg viewBox="0 0 176 40" width="176" height="40">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#000000" stop-opacity="0.12"/>
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+          </linearGradient>
+          <radialGradient id="t1" cx="50%" cy="26%" r="85%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.32"/>
+            <stop offset="55%" stop-color="#ffffff" stop-opacity="0"/>
+            <stop offset="100%" stop-color="#000000" stop-opacity="0.2"/>
+          </radialGradient>
+        </defs>
+        <line x1="7" y1="13" x2="7" y2="31" stroke="rgba(140,140,140,0.5)" stroke-width="1" opacity="0.7"/>
+        <line x1="169" y1="13" x2="169" y2="31" stroke="rgba(140,140,140,0.5)" stroke-width="1" opacity="0.7"/>
+        <rect x="10" y="18" width="156" height="8" rx="4" fill="#f4f4f5" stroke="rgba(120,120,120,0.7)" stroke-width="1"/>
+        <rect x="10" y="18" width="156" height="8" rx="4" fill="url(#g1)"/>
+        <line x1="10" y1="31.5" x2="166" y2="31.5" stroke="rgba(140,140,140,0.5)" stroke-width="1" opacity="0.5"/>
+        <line x1="10" y1="29" x2="10" y2="32.5" stroke="rgba(120,120,120,0.7)" stroke-width="1" stroke-linecap="round"/>
+        <line x1="49" y1="29" x2="49" y2="32.5" stroke="rgba(120,120,120,0.7)" stroke-width="1" stroke-linecap="round"/>
+        <line x1="88" y1="29" x2="88" y2="32.5" stroke="rgba(120,120,120,0.7)" stroke-width="1" stroke-linecap="round"/>
+        <line x1="127" y1="27.5" x2="127" y2="33.5" stroke="#4a9eff" stroke-width="2" stroke-linecap="round"/>
+        <line x1="166" y1="29" x2="166" y2="32.5" stroke="rgba(120,120,120,0.7)" stroke-width="1" stroke-linecap="round"/>
+        <g transform="translate(127,0)">
+          <rect x="-9" y="7" width="18" height="26" rx="3" fill="#ffffff" stroke="rgba(120,120,120,0.7)" stroke-width="1"/>
+          <rect x="-9" y="7" width="18" height="26" rx="3" fill="url(#t1)"/>
+          <rect x="-8" y="7.5" width="16" height="1.5" rx="0.75" fill="rgba(255,255,255,0.4)"/>
+          <line x1="-3.5" y1="15" x2="-3.5" y2="24" stroke="rgba(140,140,140,0.5)" stroke-width="0.75" opacity="0.55"/>
+          <line x1="3.5" y1="15" x2="3.5" y2="24" stroke="rgba(140,140,140,0.5)" stroke-width="0.75" opacity="0.55"/>
+          <rect x="-1.2" y="28.5" width="2.4" height="4" rx="1" fill="#4a9eff"/>
+        </g>
+      </svg>
+      <span class="val">high</span>
+    </div>
+    <div class="cap">off · low · medium · high · max</div>
+  </div>
+  <div class="card dark">
+    <div class="title">思考等级</div>
+    <div class="control">
+      <svg viewBox="0 0 176 40" width="176" height="40">
+        <defs>
+          <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#000000" stop-opacity="0.25"/>
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05"/>
+          </linearGradient>
+          <radialGradient id="t2" cx="50%" cy="26%" r="85%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.25"/>
+            <stop offset="55%" stop-color="#ffffff" stop-opacity="0"/>
+            <stop offset="100%" stop-color="#000000" stop-opacity="0.35"/>
+          </radialGradient>
+        </defs>
+        <line x1="7" y1="13" x2="7" y2="31" stroke="rgba(160,160,170,0.45)" stroke-width="1" opacity="0.7"/>
+        <line x1="169" y1="13" x2="169" y2="31" stroke="rgba(160,160,170,0.45)" stroke-width="1" opacity="0.7"/>
+        <rect x="10" y="18" width="156" height="8" rx="4" fill="#26262c" stroke="rgba(160,160,170,0.5)" stroke-width="1"/>
+        <rect x="10" y="18" width="156" height="8" rx="4" fill="url(#g2)"/>
+        <line x1="10" y1="31.5" x2="166" y2="31.5" stroke="rgba(160,160,170,0.45)" stroke-width="1" opacity="0.5"/>
+        <line x1="10" y1="29" x2="10" y2="32.5" stroke="rgba(160,160,170,0.5)" stroke-width="1" stroke-linecap="round"/>
+        <line x1="49" y1="29" x2="49" y2="32.5" stroke="rgba(160,160,170,0.5)" stroke-width="1" stroke-linecap="round"/>
+        <line x1="88" y1="29" x2="88" y2="32.5" stroke="rgba(160,160,170,0.5)" stroke-width="1" stroke-linecap="round"/>
+        <line x1="127" y1="27.5" x2="127" y2="33.5" stroke="#5aa0ff" stroke-width="2" stroke-linecap="round"/>
+        <line x1="166" y1="29" x2="166" y2="32.5" stroke="rgba(160,160,170,0.5)" stroke-width="1" stroke-linecap="round"/>
+        <g transform="translate(127,0)">
+          <rect x="-9" y="7" width="18" height="26" rx="3" fill="#2f2f36" stroke="rgba(160,160,170,0.5)" stroke-width="1"/>
+          <rect x="-9" y="7" width="18" height="26" rx="3" fill="url(#t2)"/>
+          <rect x="-8" y="7.5" width="16" height="1.5" rx="0.75" fill="rgba(255,255,255,0.3)"/>
+          <line x1="-3.5" y1="15" x2="-3.5" y2="24" stroke="rgba(160,160,170,0.45)" stroke-width="0.75" opacity="0.55"/>
+          <line x1="3.5" y1="15" x2="3.5" y2="24" stroke="rgba(160,160,170,0.45)" stroke-width="0.75" opacity="0.55"/>
+          <rect x="-1.2" y="28.5" width="2.4" height="4" rx="1" fill="#5aa0ff"/>
+        </g>
+      </svg>
+      <span class="val">high</span>
+    </div>
+    <div class="cap">off · low · medium · high · max</div>
+  </div>
+</div>
+</body>
+</html>
