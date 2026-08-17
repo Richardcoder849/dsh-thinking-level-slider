@@ -1,0 +1,26 @@
+{
+  "name": "thinking-level-slider",
+  "version": "1.0.0",
+  "description": "Permanent thinking-level (reasoning effort) slider in the composer input bar for DeepSeek Harness web.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/cordis"
+      ]
+    }
+  },
+  "files": [
+    "lib"
+  ],
+  "license": "MIT"
+}
